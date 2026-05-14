@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(ls -la ~/.ssh/ 2>/dev/null || echo \"No .ssh directory found\")",
+      "Read(//c/Users/61752/**)",
+      "Bash(ssh-keygen -t ed25519 -C \"617527024@qq.com\" -f ~/.ssh/id_ed25519 -N \"\")",
+      "Bash(ssh-keyscan github.com)",
+      "Bash(ssh -T git@github.com)"
+    ]
+  }
+}
