@@ -1,0 +1,20 @@
+# Local tool settings
+.claude/settings.local.json
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Logs and temporary files
+*.log
+*.tmp
